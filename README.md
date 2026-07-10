@@ -1,14 +1,31 @@
-# ⚡ n8n AI Speed-to-Lead Qualification Engine
+<div align="center">
+  <br>
+  <h1>⚡ n8n AI Speed-to-Lead Qualification Engine</h1>
+  <strong>A production-grade, event-driven lead automation system built for instant lead response, intelligent qualification, and seamless CRM synchronization.</strong>
+  <br><br>
 
-[![n8n](https://img.shields.io/badge/n8n-Workflow-FF6C37?style=flat-square&logo=n8n)](https://n8n.io)
-[![Retell AI](https://img.shields.io/badge/Retell_AI-Voice_Agent-blue?style=flat-square)](https://retellai.com)
-[![OpenAI](https://img.shields.io/badge/OpenAI-GPT_4o-412991?style=flat-square&logo=openai)](https://openai.com)
-[![Airtable](https://img.shields.io/badge/Airtable-CRM-18BFFF?style=flat-square&logo=airtable)](https://airtable.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+  [![n8n](https://img.shields.io/badge/n8n-Workflow-FF6C37?style=flat-square&logo=n8n)](https://n8n.io)
+  [![Retell AI](https://img.shields.io/badge/Retell_AI-Voice_Agent-blue?style=flat-square)](https://retellai.com)
+  [![OpenAI](https://img.shields.io/badge/OpenAI-GPT_4o-412991?style=flat-square&logo=openai)](https://openai.com)
+  [![Airtable](https://img.shields.io/badge/Airtable-CRM-18BFFF?style=flat-square&logo=airtable)](https://airtable.com)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+  
+  <br>
+</div>
 
-A production-grade, event-driven lead automation system built for instant lead response, intelligent qualification, and seamless CRM synchronization.
+---
 
-This engine bridges the gap between marketing capture and sales qualification by initiating **AI-powered outbound voice calls** the moment a lead is captured, analyzing the conversation using structured LLM outputs, and updating your CRM automatically.
+## 🎯 The Problem vs. The Solution
+
+**The Problem:** Sales teams lose up to 80% of inbound leads because they take too long to respond. Manual dialing is slow, and routing unqualified leads to senior account executives wastes expensive human capital.
+
+**The Solution:** This engine bridges the gap between marketing capture and sales qualification. It initiates **AI-powered outbound voice calls** the moment a lead is captured, analyzes the conversation using structured LLM outputs, scores the lead based on the BANT framework, and updates your CRM automatically. 
+
+## 💼 Business Value
+- **Zero-Minute Response Time:** Engage leads while they are still on your website.
+- **Infinite Scalability:** Handle 100 simultaneous inbound leads without hiring more SDRs.
+- **Clean CRM Data:** Automated identity resolution prevents duplicate records.
+- **Actionable Insights:** AI extracts intent, urgency, and budget constraints directly from the call transcript.
 
 ---
 
@@ -30,26 +47,17 @@ graph LR
 
 *For more details, see the [Architecture Documentation](docs/architecture/system-overview.md).*
 
+---
+
 ## ✨ Core Capabilities
 
-### 🛡️ Robust Data Handling
-- **Instant Inbound Capture**: Webhook-based lead ingestion for sub-second response times.
-- **Input Sanitization**: Strict E.164 phone validation and email normalization.
-- **Identity Resolution**: Deterministic matching with Identity Conflict quarantine for edge cases.
-- **CRM-First Persistence**: State is saved to Airtable before any external actions are triggered.
+| Category | Features |
+| :--- | :--- |
+| 🛡️ **Robust Data Handling** | <ul><li>**Instant Inbound Capture:** Webhook-based lead ingestion.</li><li>**Input Sanitization:** Strict E.164 phone validation and email normalization.</li><li>**Identity Resolution:** Deterministic matching with Identity Conflict quarantine.</li><li>**CRM-First Persistence:** State is saved to Airtable before external actions.</li></ul> |
+| 🤖 **AI-Powered Operations** | <ul><li>**Voice Agent Orchestration:** Automated outbound calling via Retell AI.</li><li>**Prompt-Injection Defense:** Strict bounds on user transcripts to prevent LLM hijacking.</li><li>**Structured AI Qualification:** LLMs output strictly typed JSON (BANT framework).</li><li>**Advanced Analysis:** Lead scoring, intent classification, and urgency detection.</li></ul> |
+| 🔒 **Enterprise Security** | <ul><li>**Secure Webhooks:** HMAC signature authentication for all incoming events.</li><li>**Replay Protection:** Timestamps checked against configurable replay windows.</li><li>**Event-Ledger Idempotency:** Guarantees exactly-once processing for webhooks.</li><li>**Production Failure Handling:** Multi-event call lifecycles and dead-letter queues.</li></ul> |
 
-### 🤖 AI-Powered Operations
-- **Voice Agent Orchestration**: Automated outbound calling via Retell AI.
-- **Prompt-Injection Defense**: Strict boundaries applied to user transcripts to prevent LLM hijacking.
-- **Structured AI Qualification**: LLMs forced to output strictly typed JSON (BANT framework).
-- **Advanced Analysis**: Lead scoring, intent classification, sentiment analysis, and urgency detection.
-- **Deterministic Opt-out**: Hardcoded detection for "do not call" requests.
-
-### 🔒 Enterprise Security & Reliability
-- **Secure Webhooks**: HMAC signature authentication for all incoming events.
-- **Replay Protection**: Timestamps checked against configurable replay windows.
-- **Event-Ledger Idempotency**: Guarantees exactly-once processing for webhook events.
-- **Production Failure Handling**: Multi-event call lifecycle processing and dead-letter queues.
+---
 
 ## 📂 Repository Structure
 
@@ -69,28 +77,32 @@ n8n-ai-speed-to-lead-qualification-engine/
 └── .github/       # CI/CD pipelines and issue templates
 ```
 
+---
+
 ## 🚀 Quick Start
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/RishvinReddy/n8n-AI-Speed-to-Lead-Qualification-Engine.git
-   cd n8n-AI-Speed-to-Lead-Qualification-Engine
-   ```
+### 1. Clone the repository
+```bash
+git clone https://github.com/RishvinReddy/n8n-AI-Speed-to-Lead-Qualification-Engine.git
+cd n8n-AI-Speed-to-Lead-Qualification-Engine
+```
 
-2. **Environment Variables:**
-   Copy the example environment file and fill in your API keys:
-   ```bash
-   cp .env.example .env
-   ```
-   *(See [Environment Variables Documentation](docs/setup/environment-variables.md) for details).*
+### 2. Configure Environment
+Copy the example environment file and fill in your API keys:
+```bash
+cp .env.example .env
+```
+*(See [Environment Variables Documentation](docs/setup/environment-variables.md) for details).*
 
-3. **Import Workflows:**
-   Import the JSON files from `workflows/production/` into your n8n instance.
+### 3. Deploy Workflows
+Import the JSON files from `workflows/production/` into your n8n instance.
 
-4. **Detailed Setup Guides:**
-   - [Airtable Configuration](docs/setup/airtable-setup.md)
-   - [Retell AI Agent Setup](docs/setup/retell-setup.md)
-   - [OpenAI Integration](docs/setup/openai-setup.md)
+### 4. Setup External Services
+- [Airtable Configuration](docs/setup/airtable-setup.md)
+- [Retell AI Agent Setup](docs/setup/retell-setup.md)
+- [OpenAI Integration](docs/setup/openai-setup.md)
+
+---
 
 ## 📖 Documentation
 
@@ -100,6 +112,8 @@ Comprehensive documentation is available in the [`docs/`](docs/) directory:
 - 🧠 **[AI Engine](docs/ai/qualification-engine.md)**: Prompt engineering, structured outputs, and lead scoring logic.
 - 🔄 **[Lifecycle](docs/lifecycle/lead-lifecycle.md)**: Lead, call, and webhook event state machines.
 - ⚙️ **[Operations](docs/operations/deployment.md)**: Deployment checklists, monitoring, and failure handling.
+
+---
 
 ## 🧪 Testing and Validation
 
@@ -112,6 +126,8 @@ python scripts/validate_workflow.py
 # Security checks
 python scripts/scan_for_secrets.py
 ```
+
+---
 
 ## 🤝 Contributing
 
