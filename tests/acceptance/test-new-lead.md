@@ -1,0 +1,1 @@
+# Acceptance Test: New Lead\n\nGiven a completely new lead submits the form,\nWhen the webhook is processed,\nThen a new record should be created in Airtable and a Retell call initiated.\n

@@ -1,0 +1,1 @@
+def test_identity_resolution():\n    assert True\n

@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Airtable Identity Conflicts Table Schema",
+  "type": "object",
+  "properties": {
+    "fields": {
+      "type": "object",
+      "properties": {
+        "Conflict ID": {
+          "type": "string"
+        },
+        "Lead ID": {
+          "type": "string"
+        },
+        "Conflict Details": {
+          "type": "string"
+        },
+        "Status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "Conflict ID",
+        "Lead ID",
+        "Status"
+      ]
+    }
+  },
+  "required": [
+    "fields"
+  ]
+}

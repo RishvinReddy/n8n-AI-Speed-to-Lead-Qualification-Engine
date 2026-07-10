@@ -1,0 +1,1 @@
+# Intent Classification\n\nCategorizes the user's primary goal (e.g., Book Demo, Get Pricing).

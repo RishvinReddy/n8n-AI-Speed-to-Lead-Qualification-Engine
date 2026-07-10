@@ -1,0 +1,10 @@
+{
+  "score": 90,
+  "qualification_status": "QUALIFIED",
+  "reason_codes": [
+    "budget_approved",
+    "decision_maker"
+  ],
+  "confidence": 0.95,
+  "summary": "Highly qualified lead ready to buy."
+}

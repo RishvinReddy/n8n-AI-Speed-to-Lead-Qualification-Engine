@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Airtable Customers Table Schema",
+  "type": "object",
+  "properties": {
+    "fields": {
+      "type": "object",
+      "properties": {
+        "Lead ID": {
+          "type": "string"
+        },
+        "First Name": {
+          "type": "string"
+        },
+        "Last Name": {
+          "type": "string"
+        },
+        "Email": {
+          "type": "string",
+          "format": "email"
+        },
+        "Phone": {
+          "type": "string"
+        },
+        "Status": {
+          "type": "string"
+        },
+        "Lead Score": {
+          "type": "integer"
+        },
+        "Qualification Reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "Lead ID",
+        "Email",
+        "Phone"
+      ]
+    }
+  },
+  "required": [
+    "fields"
+  ]
+}

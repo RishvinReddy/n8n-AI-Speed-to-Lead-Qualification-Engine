@@ -1,0 +1,12 @@
+{
+  "thresholds": {
+    "hot": 80,
+    "warm": 50,
+    "cold": 0
+  },
+  "weights": {
+    "high_intent_keyword": 20,
+    "competitor_mention": -10,
+    "budget_confirmed": 30
+  }
+}

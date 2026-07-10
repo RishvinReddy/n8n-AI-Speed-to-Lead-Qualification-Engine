@@ -1,0 +1,12 @@
+{
+  "event": "call_analyzed",
+  "call": {
+    "call_id": "call_126",
+    "agent_id": "agent_abc",
+    "call_analysis": {
+      "user_sentiment": "Angry",
+      "call_successful": false,
+      "custom_analysis_data": {}
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Retell Call Analyzed Webhook",
+  "type": "object",
+  "properties": {
+    "event": {
+      "type": "string",
+      "const": "call_analyzed"
+    },
+    "call": {
+      "type": "object",
+      "properties": {
+        "call_id": {
+          "type": "string"
+        },
+        "agent_id": {
+          "type": "string"
+        },
+        "call_analysis": {
+          "type": "object",
+          "properties": {
+            "user_sentiment": {
+              "type": "string"
+            },
+            "call_successful": {
+              "type": "boolean"
+            },
+            "custom_analysis_data": {
+              "type": "object"
+            }
+          }
+        }
+      },
+      "required": [
+        "call_id",
+        "agent_id",
+        "call_analysis"
+      ]
+    }
+  },
+  "required": [
+    "event",
+    "call"
+  ]
+}

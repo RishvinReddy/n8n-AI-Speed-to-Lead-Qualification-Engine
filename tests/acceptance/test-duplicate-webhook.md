@@ -1,0 +1,1 @@
+# Acceptance Test: Duplicate Webhook\n\nGiven a Retell webhook that has already been processed,\nWhen received again,\nThen it should be gracefully ignored.\n

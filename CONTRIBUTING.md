@@ -1,0 +1,1 @@
+# Contributing\n\nContributions are welcome! Please submit a pull request.

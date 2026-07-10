@@ -1,0 +1,1 @@
+import jsonschema\n\nprint('Schema validation')\n

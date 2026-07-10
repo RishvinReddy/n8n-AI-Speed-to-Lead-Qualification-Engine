@@ -1,0 +1,1 @@
+# Production Readiness\n\n- [ ] Rate limits configured\n- [ ] Replay protection active\n- [ ] Database backups scheduled\n- [ ] Error alert emails configured\n

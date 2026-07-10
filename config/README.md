@@ -1,0 +1,1 @@
+# Configuration\n\nThis directory contains example configuration files for business rules, scoring, and intents.\n

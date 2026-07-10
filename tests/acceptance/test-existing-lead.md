@@ -1,0 +1,1 @@
+# Acceptance Test: Existing Lead\n\nGiven an existing lead submits the form,\nWhen the webhook is processed,\nThen the existing record should be updated without duplicates.\n

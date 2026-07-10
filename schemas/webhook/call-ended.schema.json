@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Retell Call Ended Webhook",
+  "type": "object",
+  "properties": {
+    "event": {
+      "type": "string",
+      "const": "call_ended"
+    },
+    "call": {
+      "type": "object",
+      "properties": {
+        "call_id": {
+          "type": "string"
+        },
+        "agent_id": {
+          "type": "string"
+        },
+        "call_status": {
+          "type": "string"
+        },
+        "end_timestamp": {
+          "type": "integer"
+        },
+        "recording_url": {
+          "type": "string"
+        },
+        "transcript": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "call_id",
+        "agent_id",
+        "call_status",
+        "end_timestamp"
+      ]
+    }
+  },
+  "required": [
+    "event",
+    "call"
+  ]
+}

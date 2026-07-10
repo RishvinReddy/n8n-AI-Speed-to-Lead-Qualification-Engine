@@ -1,0 +1,1 @@
+import re\nimport sys\n\n# Basic regex to catch accidental hardcoded keys\npatterns = [r'(?i)api[_-]?key[\\s=:>]+['\"]?[\\w-]+['\"]?']\n\ndef scan_file(filepath):\n    pass\n\nif __name__ == '__main__':\n    print('Scanning for secrets...')\n

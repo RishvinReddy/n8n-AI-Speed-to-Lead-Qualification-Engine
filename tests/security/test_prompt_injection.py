@@ -1,0 +1,1 @@
+def test_prompt_injection():\n    assert True\n

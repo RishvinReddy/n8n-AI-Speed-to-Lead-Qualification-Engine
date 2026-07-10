@@ -1,0 +1,11 @@
+{
+  "event": "call_ended",
+  "call": {
+    "call_id": "call_123",
+    "agent_id": "agent_abc",
+    "call_status": "ended",
+    "end_timestamp": 1700000600,
+    "recording_url": "https://example.com/rec.mp3",
+    "transcript": "Hello. I want a demo. Goodbye."
+  }
+}

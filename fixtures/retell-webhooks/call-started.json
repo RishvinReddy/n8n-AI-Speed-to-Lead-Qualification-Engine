@@ -1,0 +1,9 @@
+{
+  "event": "call_started",
+  "call": {
+    "call_id": "call_123",
+    "agent_id": "agent_abc",
+    "call_status": "in_progress",
+    "start_timestamp": 1700000000
+  }
+}

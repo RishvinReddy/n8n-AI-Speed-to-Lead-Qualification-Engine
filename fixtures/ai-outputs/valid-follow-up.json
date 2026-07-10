@@ -1,0 +1,9 @@
+{
+  "score": 50,
+  "qualification_status": "FOLLOW_UP",
+  "reason_codes": [
+    "needs_more_info"
+  ],
+  "confidence": 0.8,
+  "summary": "Interested but needs a technical deep dive."
+}

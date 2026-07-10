@@ -1,0 +1,1 @@
+# Acceptance Test: Opt Out\n\nGiven a call transcript where the user says 'stop calling me',\nWhen the AI analyzes the call,\nThen the status should be OPT_OUT and no further calls scheduled.\n

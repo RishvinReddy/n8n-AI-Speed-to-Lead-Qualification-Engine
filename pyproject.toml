@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "n8n-ai-speed-to-lead-qualification-engine"
+version = "1.0.0"
+description = "AI-powered Speed-to-Lead Qualification Engine on n8n"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+jsonschema = "^4.19.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]

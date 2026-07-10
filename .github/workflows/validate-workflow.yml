@@ -1,0 +1,1 @@
+name: Validate n8n Workflows\non: [push, pull_request]\njobs:\n  validate:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - name: Set up Python\n        uses: actions/setup-python@v4\n        with:\n          python-version: '3.10'\n      - name: Run workflow validation\n        run: python scripts/validate_workflow.py\n

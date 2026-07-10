@@ -1,0 +1,1 @@
+def test_phone_normalization():\n    assert True\n

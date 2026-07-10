@@ -1,0 +1,1 @@
+# Assets\n\nStatic assets like screenshots and diagrams.

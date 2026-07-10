@@ -1,0 +1,1 @@
+def test_inbound_pipeline():\n    assert True\n

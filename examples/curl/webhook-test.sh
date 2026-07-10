@@ -1,0 +1,1 @@
+#!/bin/bash\ncurl -X POST $N8N_WEBHOOK_URL/retell \\\n  -H 'Content-Type: application/json' \\\n  -H 'X-Retell-Signature: example-sig' \\\n  -d @../payloads/webhook-event.example.json\n

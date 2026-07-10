@@ -1,0 +1,1 @@
+# Troubleshooting\n\nCommon issues and their resolutions (e.g., signature mismatch, Airtable rate limits).

@@ -1,0 +1,1 @@
+# Identity Conflicts Table\n\nLogs edge cases where leads cannot be deterministically merged.

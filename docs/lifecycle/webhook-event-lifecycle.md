@@ -1,0 +1,1 @@
+# Webhook Event Lifecycle\n\nReceived -> Authenticated -> Logged -> Processed -> Marked Complete.

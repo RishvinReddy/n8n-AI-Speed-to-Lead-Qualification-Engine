@@ -1,0 +1,1 @@
+# Webhook Pipeline\n\nIngests events from Retell AI (call started, call ended, call analyzed). Validates signatures to prevent spoofing.

@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "state": "NEW",
+      "action": "trigger_call",
+      "delay_minutes": 0
+    },
+    {
+      "state": "NO_ANSWER",
+      "action": "retry_call",
+      "delay_minutes": 60,
+      "max_retries": 3
+    }
+  ]
+}

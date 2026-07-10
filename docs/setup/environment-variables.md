@@ -1,0 +1,1 @@
+# Environment Variables\n\nCopy `.env.example` to `.env` and fill in the required values.

@@ -1,0 +1,1 @@
+# Sentiment Analysis\n\nDetects if the user was frustrated, interested, or neutral.

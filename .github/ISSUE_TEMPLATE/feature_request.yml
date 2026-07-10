@@ -1,0 +1,1 @@
+name: Feature Request\ndescription: Suggest an idea for this project\ntitle: '[FEAT] '\nlabels: [enhancement]\nbody:\n  - type: textarea\n    attributes:\n      label: Describe the feature\n

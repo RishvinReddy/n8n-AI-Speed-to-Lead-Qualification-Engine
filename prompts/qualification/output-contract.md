@@ -1,0 +1,1 @@
+The AI MUST output valid JSON conforming strictly to the `schemas/ai/qualification.schema.json`. Under no circumstances should the output contain markdown formatting such as ```json or any conversational filler.

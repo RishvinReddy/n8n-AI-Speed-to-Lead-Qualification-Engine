@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Lead Score Output",
+  "type": "object",
+  "properties": {
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "qualification_status": {
+      "type": "string",
+      "enum": [
+        "QUALIFIED",
+        "NOT_INTERESTED",
+        "FOLLOW_UP",
+        "OPT_OUT",
+        "UNQUALIFIED"
+      ]
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "score",
+    "qualification_status",
+    "reason_codes",
+    "confidence",
+    "summary"
+  ]
+}

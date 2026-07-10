@@ -1,0 +1,9 @@
+{
+  "score": 0,
+  "qualification_status": "OPT_OUT",
+  "reason_codes": [
+    "requested_do_not_call"
+  ],
+  "confidence": 0.99,
+  "summary": "Lead explicitly asked to be removed."
+}

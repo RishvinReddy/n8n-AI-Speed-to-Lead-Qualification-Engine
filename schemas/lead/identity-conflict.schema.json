@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Identity Conflict Schema",
+  "type": "object",
+  "properties": {
+    "conflict_id": {
+      "type": "string"
+    },
+    "existing_lead_id": {
+      "type": "string"
+    },
+    "incoming_data": {
+      "type": "object"
+    },
+    "conflict_type": {
+      "type": "string",
+      "enum": [
+        "EMAIL_MATCH_PHONE_MISMATCH",
+        "PHONE_MATCH_EMAIL_MISMATCH"
+      ]
+    },
+    "resolution_status": {
+      "type": "string",
+      "enum": [
+        "PENDING",
+        "RESOLVED_MERGE",
+        "RESOLVED_CREATE_NEW",
+        "DISCARDED"
+      ]
+    }
+  },
+  "required": [
+    "conflict_id",
+    "existing_lead_id",
+    "conflict_type",
+    "resolution_status"
+  ]
+}

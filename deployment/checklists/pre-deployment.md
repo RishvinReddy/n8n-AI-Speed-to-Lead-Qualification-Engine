@@ -1,0 +1,1 @@
+# Pre-deployment Checklist\n\n- [ ] Environment variables set in `.env`\n- [ ] Webhook URL registered with Retell AI\n- [ ] Airtable Base ID and Table IDs verified\n- [ ] OpenAI API Key tested\n

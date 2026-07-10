@@ -1,0 +1,22 @@
+{
+  "intents": [
+    {
+      "name": "book_demo",
+      "keywords": [
+        "demo",
+        "see it in action",
+        "show me"
+      ],
+      "score_modifier": 20
+    },
+    {
+      "name": "pricing_inquiry",
+      "keywords": [
+        "price",
+        "cost",
+        "how much"
+      ],
+      "score_modifier": 10
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "event": "lead_qualified",
+      "channels": [
+        "email",
+        "slack"
+      ],
+      "priority": "high"
+    },
+    {
+      "event": "identity_conflict",
+      "channels": [
+        "slack"
+      ],
+      "priority": "medium"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+# Documentation\n\nWelcome to the documentation for the n8n AI Speed-to-Lead Qualification Engine.\n\n## Sections\n- [Architecture](architecture/)\n- [Setup](setup/)\n- [Security](security/)\n- [Data Model](data-model/)\n- [Lifecycle](lifecycle/)\n- [AI](ai/)\n- [Operations](operations/)

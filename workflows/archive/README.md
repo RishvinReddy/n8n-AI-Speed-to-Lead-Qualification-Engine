@@ -1,0 +1,1 @@
+# Archive\n\nOld or deprecated n8n workflows.

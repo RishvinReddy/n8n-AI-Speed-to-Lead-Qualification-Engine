@@ -1,0 +1,1 @@
+# Lead Scoring\n\nAlgorithmic scoring based on extracted intent and budget data.

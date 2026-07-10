@@ -1,0 +1,9 @@
+{
+  "event": "call_started",
+  "call": {
+    "call_id": "replay",
+    "agent_id": "replay",
+    "call_status": "in_progress",
+    "start_timestamp": 1700000000
+  }
+}

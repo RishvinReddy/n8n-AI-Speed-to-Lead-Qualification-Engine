@@ -1,0 +1,1 @@
+# Retry Strategy\n\nExponential backoff for external API rate limits or transient errors.

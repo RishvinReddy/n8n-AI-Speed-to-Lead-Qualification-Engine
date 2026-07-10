@@ -1,0 +1,12 @@
+{
+  "event": "call_analyzed",
+  "call": {
+    "call_id": "call_123",
+    "agent_id": "agent_abc",
+    "call_analysis": {
+      "user_sentiment": "Positive",
+      "call_successful": true,
+      "custom_analysis_data": {}
+    }
+  }
+}

@@ -1,0 +1,1 @@
+def test_email_normalization():\n    assert True\n

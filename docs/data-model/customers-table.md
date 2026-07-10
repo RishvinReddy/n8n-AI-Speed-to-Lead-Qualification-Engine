@@ -1,0 +1,1 @@
+# Customers Table\n\nStores normalized lead data and their qualification status.

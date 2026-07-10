@@ -1,0 +1,1 @@
+# Lead Lifecycle\n\nFrom submission -> normalization -> calling -> qualification -> CRM update.

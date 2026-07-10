@@ -1,0 +1,1 @@
+# Fixtures\n\nSample JSON payloads used for testing the system.

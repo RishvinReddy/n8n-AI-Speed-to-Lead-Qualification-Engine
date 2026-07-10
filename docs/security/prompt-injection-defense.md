@@ -1,0 +1,1 @@
+# Prompt Injection Defense\n\nUser inputs (transcripts) are bounded and context-isolated to prevent malicious instructions from hijacking the LLM.
