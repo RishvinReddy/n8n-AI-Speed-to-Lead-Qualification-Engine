@@ -1,1 +1,5 @@
-# Acceptance Test: Identity Conflict\n\nGiven a form submission with an existing phone but different email,\nWhen processed,\nThen an Identity Conflict record should be created.\n
+# Acceptance Test: Identity Conflict
+
+Given a form submission with an existing phone but different email,
+When processed,
+Then an Identity Conflict record should be created.

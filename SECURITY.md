@@ -1,1 +1,9 @@
-# Security Policy\n\n## Supported Versions\n| Version | Supported          |\n| ------- | ------------------ |\n| 1.0.x   | :white_check_mark: |\n\n## Reporting a Vulnerability\nPlease report security vulnerabilities to the email provided in the contact section.
+# Security Policy
+
+## Supported Versions
+| Version | Supported          |
+| ------- | ------------------ |
+| 1.0.x   | :white_check_mark: |
+
+## Reporting a Vulnerability
+Please report security vulnerabilities to the email provided in the contact section.

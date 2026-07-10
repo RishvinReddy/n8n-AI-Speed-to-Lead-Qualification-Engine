@@ -1,1 +1,10 @@
-import json\nimport glob\nimport jsonschema\n\ndef validate_all():\n    print('Validating fixtures against schemas...')\n    # Implementation would load schemas and match fixtures to them.\n\nif __name__ == '__main__':\n    validate_all()\n
+import json
+import glob
+import jsonschema
+
+def validate_all():
+    print('Validating fixtures against schemas...')
+    # Implementation would load schemas and match fixtures to them.
+
+if __name__ == '__main__':
+    validate_all()

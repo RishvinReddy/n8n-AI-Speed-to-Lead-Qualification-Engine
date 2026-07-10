@@ -1,1 +1,12 @@
-name: Security Improvement\ndescription: Propose a security enhancement\ntitle: '[SECURITY] '\nlabels: [security, enhancement]\nbody:\n  - type: textarea\n    id: description\n    attributes:\n      label: Description\n      description: Details of the security improvement.\n    validations:\n      required: true\n
+name: Security Improvement
+description: Propose a security enhancement
+title: '[SECURITY] '
+labels: [security, enhancement]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Details of the security improvement.
+    validations:
+      required: true

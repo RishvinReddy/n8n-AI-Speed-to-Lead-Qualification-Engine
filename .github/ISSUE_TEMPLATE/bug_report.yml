@@ -1,1 +1,8 @@
-name: Bug Report\ndescription: Create a report to help us improve\ntitle: '[BUG] '\nlabels: [bug]\nbody:\n  - type: textarea\n    attributes:\n      label: Describe the bug\n
+name: Bug Report
+description: Create a report to help us improve
+title: '[BUG] '
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Describe the bug

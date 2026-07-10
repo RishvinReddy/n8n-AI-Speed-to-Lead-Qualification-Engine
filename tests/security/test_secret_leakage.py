@@ -1,1 +1,2 @@
-def test_secret_leakage():\n    assert True\n
+def test_secret_leakage():
+    assert True

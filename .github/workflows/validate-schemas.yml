@@ -1,1 +1,15 @@
-name: Validate Schemas\non: [push, pull_request]\njobs:\n  validate:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - name: Set up Python\n        uses: actions/setup-python@v4\n        with:\n          python-version: '3.10'\n      - name: Install dependencies\n        run: pip install jsonschema\n      - name: Run schema validation\n        run: python scripts/validate_schemas.py\n
+name: Validate Schemas
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+      - name: Install dependencies
+        run: pip install jsonschema
+      - name: Run schema validation
+        run: python scripts/validate_schemas.py

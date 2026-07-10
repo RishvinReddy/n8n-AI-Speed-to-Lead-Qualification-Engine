@@ -1,1 +1,2 @@
-def test_invalid_signature():\n    assert True\n
+def test_invalid_signature():
+    assert True

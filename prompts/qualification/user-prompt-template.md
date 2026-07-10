@@ -1,1 +1,7 @@
-Analyze the following call transcript and output the qualification results according to the defined JSON schema.\n\nTranscript:\n{{transcript}}\n\nLead Profile:\n{{lead_profile}}
+Analyze the following call transcript and output the qualification results according to the defined JSON schema.
+
+Transcript:
+{{transcript}}
+
+Lead Profile:
+{{lead_profile}}

@@ -1,1 +1,5 @@
-# n8n Setup\n\n1. Import the workflows from `workflows/production`.\n2. Set up credentials for Airtable, OpenAI, and HTTP Requests.\n3. Configure webhook URLs in the `.env`.
+# n8n Setup
+
+1. Import the workflows from `workflows/production`.
+2. Set up credentials for Airtable, OpenAI, and HTTP Requests.
+3. Configure webhook URLs in the `.env`.

@@ -1,1 +1,6 @@
-# Prerequisites\n\n- n8n instance (self-hosted or cloud)\n- Airtable account\n- Retell AI account\n- OpenAI API key
+# Prerequisites
+
+- n8n instance (self-hosted or cloud)
+- Airtable account
+- Retell AI account
+- OpenAI API key

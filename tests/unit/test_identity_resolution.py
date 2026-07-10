@@ -1,1 +1,2 @@
-def test_identity_resolution():\n    assert True\n
+def test_identity_resolution():
+    assert True

@@ -1,1 +1,2 @@
-def test_qualification_pipeline():\n    assert True\n
+def test_qualification_pipeline():
+    assert True

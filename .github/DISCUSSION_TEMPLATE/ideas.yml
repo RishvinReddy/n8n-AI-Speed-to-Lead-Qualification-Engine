@@ -1,1 +1,6 @@
-title: 'Idea: '\nlabels: ['enhancement']\nbody:\n  - type: textarea\n    attributes:\n      label: What is your idea?\n
+title: 'Idea: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    attributes:
+      label: What is your idea?

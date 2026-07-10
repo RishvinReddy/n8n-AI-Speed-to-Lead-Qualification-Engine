@@ -1,1 +1,5 @@
-## Description\n\n## Checklist\n- [ ] Tests pass\n- [ ] Schemas validated
+## Description
+
+## Checklist
+- [ ] Tests pass
+- [ ] Schemas validated

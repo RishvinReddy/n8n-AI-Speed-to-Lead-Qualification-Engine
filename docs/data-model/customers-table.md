@@ -1,1 +1,3 @@
-# Customers Table\n\nStores normalized lead data and their qualification status.
+# Customers Table
+
+Stores normalized lead data and their qualification status.

@@ -1,1 +1,6 @@
-# Post-deployment\n\n- [ ] Test form submission flow\n- [ ] Verify identity conflict creation\n- [ ] Verify webhook deduplication\n- [ ] Run a test call to confirm audio/transcription flow\n
+# Post-deployment
+
+- [ ] Test form submission flow
+- [ ] Verify identity conflict creation
+- [ ] Verify webhook deduplication
+- [ ] Run a test call to confirm audio/transcription flow

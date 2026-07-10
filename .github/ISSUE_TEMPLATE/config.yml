@@ -1,1 +1,5 @@
-blank_issues_enabled: false\ncontact_links:\n  - name: Ask a question\n    url: https://github.com/your-username/n8n-ai-speed-to-lead-qualification-engine/discussions\n    about: Ask the community for help\n
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/your-username/n8n-ai-speed-to-lead-qualification-engine/discussions
+    about: Ask the community for help

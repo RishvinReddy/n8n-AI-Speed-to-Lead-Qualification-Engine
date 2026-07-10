@@ -1,1 +1,3 @@
-# Field Mapping\n\nMaps Airtable fields to the JSON schemas used in the workflow.
+# Field Mapping
+
+Maps Airtable fields to the JSON schemas used in the workflow.

@@ -1,1 +1,2 @@
-def test_email_normalization():\n    assert True\n
+def test_email_normalization():
+    assert True

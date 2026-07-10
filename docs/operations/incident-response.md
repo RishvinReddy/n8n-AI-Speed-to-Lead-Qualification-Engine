@@ -1,1 +1,3 @@
-# Incident Response\n\nPlaybook for responding to failed calls or webhook drops.
+# Incident Response
+
+Playbook for responding to failed calls or webhook drops.

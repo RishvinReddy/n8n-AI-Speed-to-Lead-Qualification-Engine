@@ -1,1 +1,3 @@
-# Fixtures\n\nSample JSON payloads used for testing the system.
+# Fixtures
+
+Sample JSON payloads used for testing the system.

@@ -1,1 +1,3 @@
-# Secrets Management\n\nUse n8n's built-in credential management. Do not hardcode secrets in workflows.
+# Secrets Management
+
+Use n8n's built-in credential management. Do not hardcode secrets in workflows.

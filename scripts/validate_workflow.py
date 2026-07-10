@@ -1,1 +1,3 @@
-import json\n\nprint('Workflow validation')\n
+import json
+
+print('Workflow validation')

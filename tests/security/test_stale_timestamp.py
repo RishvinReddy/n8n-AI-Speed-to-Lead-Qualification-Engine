@@ -1,1 +1,2 @@
-def test_stale_timestamp():\n    assert True\n
+def test_stale_timestamp():
+    assert True

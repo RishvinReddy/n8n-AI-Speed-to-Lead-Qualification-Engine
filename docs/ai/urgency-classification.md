@@ -1,1 +1,3 @@
-# Urgency Classification\n\nDetermines how quickly the lead needs a solution.
+# Urgency Classification
+
+Determines how quickly the lead needs a solution.

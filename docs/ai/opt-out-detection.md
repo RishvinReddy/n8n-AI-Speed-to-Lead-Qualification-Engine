@@ -1,1 +1,3 @@
-# Opt-out Detection\n\nStrictly identifies requests to not be contacted again.
+# Opt-out Detection
+
+Strictly identifies requests to not be contacted again.

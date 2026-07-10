@@ -1,1 +1,8 @@
-import hashlib\n\ndef generate_checksum(filepath):\n    with open(filepath, 'rb') as f:\n        return hashlib.sha256(f.read()).hexdigest()\n\nif __name__ == '__main__':\n    print('Checksum generation utility')\n
+import hashlib
+
+def generate_checksum(filepath):
+    with open(filepath, 'rb') as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+if __name__ == '__main__':
+    print('Checksum generation utility')

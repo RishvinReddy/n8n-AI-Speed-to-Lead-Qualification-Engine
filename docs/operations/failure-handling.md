@@ -1,1 +1,3 @@
-# Failure Handling\n\nError triggers and dead-letter queues for failed executions.
+# Failure Handling
+
+Error triggers and dead-letter queues for failed executions.

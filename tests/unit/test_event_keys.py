@@ -1,1 +1,2 @@
-def test_event_keys():\n    assert True\n
+def test_event_keys():
+    assert True

@@ -1,1 +1,3 @@
-# Call Lifecycle\n\nInitiation -> Ringing -> In Progress -> Ended -> Analyzed.
+# Call Lifecycle
+
+Initiation -> Ringing -> In Progress -> Ended -> Analyzed.

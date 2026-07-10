@@ -1,1 +1,5 @@
-# Acceptance Test: Qualified Lead\n\nGiven a call transcript indicating high intent,\nWhen the AI analyzes the call,\nThen the status should be updated to QUALIFIED and notifications sent.\n
+# Acceptance Test: Qualified Lead
+
+Given a call transcript indicating high intent,
+When the AI analyzes the call,
+Then the status should be updated to QUALIFIED and notifications sent.

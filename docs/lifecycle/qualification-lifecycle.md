@@ -1,1 +1,3 @@
-# Qualification Lifecycle\n\nRaw Transcript -> AI Processing -> Structured Output -> Scoring -> Status Assignment.
+# Qualification Lifecycle
+
+Raw Transcript -> AI Processing -> Structured Output -> Scoring -> Status Assignment.

@@ -1,1 +1,5 @@
-def scan_pii():\n    print('Scanning fixtures for unmasked PII...')\n\nif __name__ == '__main__':\n    scan_pii()\n
+def scan_pii():
+    print('Scanning fixtures for unmasked PII...')
+
+if __name__ == '__main__':
+    scan_pii()

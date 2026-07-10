@@ -1,1 +1,3 @@
-# Structured Output\n\nForces the LLM to return strictly typed JSON.
+# Structured Output
+
+Forces the LLM to return strictly typed JSON.

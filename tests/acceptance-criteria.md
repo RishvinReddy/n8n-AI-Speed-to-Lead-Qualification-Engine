@@ -1,1 +1,3 @@
-# Acceptance Criteria\n\nCore requirements the system must pass before deployment.
+# Acceptance Criteria
+
+Core requirements the system must pass before deployment.

@@ -1,1 +1,2 @@
-def test_lead_scoring():\n    assert True\n
+def test_lead_scoring():
+    assert True

@@ -1,1 +1,3 @@
-# Scripts\n\nUtility scripts for validating schemas, fixtures, and scanning for security issues.\n
+# Scripts
+
+Utility scripts for validating schemas, fixtures, and scanning for security issues.

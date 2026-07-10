@@ -1,1 +1,2 @@
-def test_event_ledger():\n    assert True\n
+def test_event_ledger():
+    assert True

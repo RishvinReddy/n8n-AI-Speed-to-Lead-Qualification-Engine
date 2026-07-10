@@ -1,1 +1,3 @@
-# Webhook Events Table\n\nAn append-only ledger of all incoming webhooks for audit and idempotency.
+# Webhook Events Table
+
+An append-only ledger of all incoming webhooks for audit and idempotency.

@@ -1,1 +1,2 @@
-def test_formula_escaping():\n    assert True\n
+def test_formula_escaping():
+    assert True

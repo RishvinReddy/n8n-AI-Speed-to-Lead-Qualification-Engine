@@ -1,1 +1,3 @@
-# Qualification Engine\n\nThe core logic for extracting BANT fields from conversational transcripts.
+# Qualification Engine
+
+The core logic for extracting BANT fields from conversational transcripts.

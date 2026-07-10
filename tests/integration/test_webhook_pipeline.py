@@ -1,1 +1,2 @@
-def test_webhook_pipeline():\n    assert True\n
+def test_webhook_pipeline():
+    assert True

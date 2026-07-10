@@ -1,1 +1,2 @@
-def test_phone_normalization():\n    assert True\n
+def test_phone_normalization():
+    assert True

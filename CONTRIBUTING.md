@@ -1,1 +1,3 @@
-# Contributing\n\nContributions are welcome! Please submit a pull request.
+# Contributing
+
+Contributions are welcome! Please submit a pull request.

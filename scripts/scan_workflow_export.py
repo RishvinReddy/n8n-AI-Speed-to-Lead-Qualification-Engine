@@ -1,1 +1,3 @@
-import json\n\nprint('Workflow scanner')\n
+import json
+
+print('Workflow scanner')

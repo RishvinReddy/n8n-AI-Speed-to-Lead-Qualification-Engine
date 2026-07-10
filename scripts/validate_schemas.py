@@ -1,1 +1,3 @@
-import jsonschema\n\nprint('Schema validation')\n
+import jsonschema
+
+print('Schema validation')

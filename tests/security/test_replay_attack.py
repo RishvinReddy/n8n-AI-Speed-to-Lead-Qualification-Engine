@@ -1,1 +1,2 @@
-def test_replay_attack():\n    assert True\n
+def test_replay_attack():
+    assert True
